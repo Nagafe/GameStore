@@ -100,6 +100,5 @@ Siga os passos abaixo para executar o projeto localmente:
 
 Feito por **Nagafe de Oliveira Martins**.
 
-[LinkedIn](https://www.linkedin.com/in/nagafe-martins-38509a1a3/) | [GitHub](https://github.com/Nagafe?tab=repositories)
-
+[LinkedIn](https://www.linkedin.com/in/nagafe-martins-38509a1a3/) | [GitHub](https://github.com/Nagafe?tab=repositories) | [YouTube](https://youtu.be/Il0Nm6-lsLk)
 -----
